@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess rules for beginners | BSMIB</title>
+<meta name="description" content="How every piece moves, check and checkmate, castling, en passant, promotion, and all the ways a game of chess can end in a draw.">
+<link rel="canonical" href="https://bsmib.com/guides/chess-rules-for-beginners/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chess rules for beginners | BSMIB">
+<meta property="og:description" content="How every piece moves, check and checkmate, castling, en passant, promotion, and all the ways a game of chess can end in a draw.">
+<meta property="og:url" content="https://bsmib.com/guides/chess-rules-for-beginners/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/chess.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=45118ed043">
+<link rel="stylesheet" href="/assets/theme.css?v=45118ed043">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Chess (BSMIB)</p><h1>Chess rules for beginners</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 5 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Chess has a reputation for being difficult, but the rules fit on a couple of pages. What makes it deep is how those simple rules combine. When I built <a href="https://chess.bsmib.com/">Chess (BSMIB)</a>, I had to write every rule into the game's engine, which forced me to understand each one exactly. This guide explains them in the order I wish someone had explained them to me.</p>
+
+<h2>The board and the goal</h2>
+<p>Chess is played by two players, White and Black, on a board of 64 squares in 8 rows and 8 columns. The board is placed so that each player has a light square in their bottom-right corner. White always moves first, and the players then take turns, one move each.</p>
+<p>The goal is to <strong>checkmate</strong> the other player's king: to attack it so that it has no way to escape. You never actually capture the king. The game ends the moment it is trapped.</p>
+
+<h2>Setting up</h2>
+<p>Each player starts with 16 pieces. On the row closest to you, from left to right: rook, knight, bishop, queen, king, bishop, knight, rook. The row in front of them is filled with eight pawns. A simple way to remember where the queen goes: the queen starts on a square of her own colour, so the white queen sits on a light square and the black queen on a dark one.</p>
+
+<h2>How each piece moves</h2>
+<ul>
+<li><strong>King:</strong> one square in any direction. The most important piece, but one of the weakest movers.</li>
+<li><strong>Queen:</strong> any number of squares in a straight line, sideways, up and down, or diagonally. The most powerful piece.</li>
+<li><strong>Rook:</strong> any number of squares sideways or up and down.</li>
+<li><strong>Bishop:</strong> any number of squares diagonally. Each bishop stays on its starting colour for the whole game.</li>
+<li><strong>Knight:</strong> in an L shape: two squares in one direction and then one square to the side. It is the only piece that can jump over others.</li>
+<li><strong>Pawn:</strong> one square straight forward, or two squares forward on its very first move. Pawns capture differently from how they move: one square diagonally forward.</li>
+</ul>
+<p>Apart from the knight, no piece can jump over another. A piece captures by moving onto a square occupied by an opposing piece, which is then removed from the board.</p>
+
+<h2>Check, checkmate and stalemate</h2>
+<p>When a king is attacked, it is in <strong>check</strong>. The player in check must get out of it on their very next move, by moving the king, blocking the attack, or capturing the attacking piece. You are never allowed to make a move that leaves your own king in check.</p>
+<p>If a king is in check and there is no legal way out, that is <strong>checkmate</strong>, and the game is over.</p>
+<p><strong>Stalemate</strong> is different: the player to move is <em>not</em> in check but has no legal move at all. Stalemate is a draw, not a win. Many beginners have thrown away a winning position by trapping the opposing king without giving check.</p>
+
+<h2>The three special moves</h2>
+<h3>Castling</h3>
+<p>Castling is the only move where two pieces move at once. The king moves two squares toward one of its rooks, and that rook jumps to the square on the king's other side. It tucks the king into safety and brings the rook into play. You may castle only if:</p>
+<ul>
+<li>neither the king nor that rook has moved yet in the game,</li>
+<li>there are no pieces between them,</li>
+<li>the king is not in check, and</li>
+<li>the king does not pass through or land on a square that is attacked.</li>
+</ul>
+
+<h3>En passant</h3>
+<p>If a pawn moves two squares forward from its starting square and lands right beside an opposing pawn, that opposing pawn may capture it as if it had moved only one square. The capture must be made immediately, on the very next move, or the chance is gone. It is the rule beginners most often think is a bug.</p>
+
+<h3>Promotion</h3>
+<p>When a pawn reaches the far end of the board, it must be turned into a queen, rook, bishop or knight of the same colour. Almost everyone chooses a queen, which is why this is often called "queening". In Chess (BSMIB) you can turn on <em>Auto-queen</em> in the settings so the game picks the queen for you without asking.</p>
+
+<h2>Other ways a game can be drawn</h2>
+<ul>
+<li><strong>Agreement:</strong> both players agree to a draw.</li>
+<li><strong>Threefold repetition:</strong> the same position appears three times with the same player to move.</li>
+<li><strong>The 50-move rule:</strong> 50 moves by each player pass with no capture and no pawn move.</li>
+<li><strong>Not enough material:</strong> neither side has enough pieces left to deliver checkmate, for example king against king.</li>
+</ul>
+<p>In online play with a clock, running out of time loses the game, unless your opponent no longer has enough pieces to checkmate you, in which case it is a draw.</p>
+
+<h2>What the pieces are worth</h2>
+<p>Beginners often find it useful to give each piece a rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9. The king is priceless. These numbers are only a guide, but they help you decide whether a trade is good. Giving up a rook for a knight is usually a bad deal; winning a rook for a bishop is usually a good one.</p>
+
+<h2>Where to go next</h2>
+<p>The best way to make the rules stick is to play. In Chess (BSMIB) you can play against the computer on Easy, Medium, Hard or Master, undo your mistakes while you learn, and play a friend on the same device. When you are comfortable with the moves, read <a href="/guides/chess-openings-for-beginners/">my guide to the opening</a> to start your games well.</p>
+<aside class="guide-cta"><img src="/assets/apps/chess.png" alt="" width="64" height="64"><div><h2>Chess (BSMIB)</h2><p>Classic chess with clocks. Online, nearby or against the computer.</p><div class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.premiumchess.app" rel="noopener" aria-label="Get Chess (BSMIB) on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2cc3ff" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffc94d" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.7 0-2.2z"/><path fill="#ff4f8b" d="M3.6 21.8 13.4 12l3.4 3.4-11.9 6.7c-.5.2-.9.1-1.3-.3z"/><path fill="#36d27a" d="M3.6 2.2c.4-.4.8-.5 1.3-.3l11.9 6.7-3.4 3.4z"/></svg><span><small>Get it on</small>Google Play</span></a><a class="btn btn-web" href="https://chess.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>

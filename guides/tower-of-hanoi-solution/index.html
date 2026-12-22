@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to solve the Tower of Hanoi in the fewest moves | BSMIB</title>
+<meta name="description" content="The simple pattern behind the Tower of Hanoi, a worked three-disc example, the move-count formula and a shortcut you can follow without thinking.">
+<link rel="canonical" href="https://bsmib.com/guides/tower-of-hanoi-solution/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to solve the Tower of Hanoi in the fewest moves | BSMIB">
+<meta property="og:description" content="The simple pattern behind the Tower of Hanoi, a worked three-disc example, the move-count formula and a shortcut you can follow without thinking.">
+<meta property="og:url" content="https://bsmib.com/guides/tower-of-hanoi-solution/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=45118ed043">
+<link rel="stylesheet" href="/assets/theme.css?v=45118ed043">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>How to solve the Tower of Hanoi in the fewest moves</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 4 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>The Tower of Hanoi is one of my favourite puzzles, and it is one of the puzzle types in <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a>. It looks impossible the first time you try it with more than a few discs, but there is a simple pattern behind it. Once you see the pattern, you can solve any size of tower in the fewest possible moves.</p>
+
+<h2>The rules</h2>
+<p>You have three pegs. A stack of discs sits on the first peg, largest at the bottom and smallest at the top. The goal is to move the whole stack to another peg. In my game, that is the right-hand peg.</p>
+<ul>
+<li>You may move only one disc at a time.</li>
+<li>You may move only the top disc of a stack.</li>
+<li>A disc may never be placed on top of a smaller disc.</li>
+</ul>
+
+<h2>The key idea</h2>
+<p>Forget about all the discs for a moment and think only about the biggest one. To move it to the target peg, two things must be true: the target peg must be empty, and every other disc must be out of the way on the third peg.</p>
+<p>So solving a tower of <em>n</em> discs always comes down to three steps:</p>
+<ol>
+<li>Move the top <em>n</em> &minus; 1 discs to the spare peg.</li>
+<li>Move the biggest disc to the target peg.</li>
+<li>Move the <em>n</em> &minus; 1 discs from the spare peg onto the biggest disc.</li>
+</ol>
+<p>Steps 1 and 3 are smaller versions of the same puzzle, and you solve them the same way. Programmers call this recursion, but you don't need to know the word to use it.</p>
+
+<h2>Worked example with three discs</h2>
+<p>Call the pegs A (start), B (spare) and C (target), and the discs 1 (small), 2 (medium) and 3 (large).</p>
+<ol>
+<li>Disc 1 from A to C</li>
+<li>Disc 2 from A to B</li>
+<li>Disc 1 from C to B. The top two discs are now on B.</li>
+<li>Disc 3 from A to C. The biggest disc is home.</li>
+<li>Disc 1 from B to A</li>
+<li>Disc 2 from B to C</li>
+<li>Disc 1 from A to C. Solved.</li>
+</ol>
+<p>Seven moves. You cannot do it in fewer.</p>
+
+<h2>How many moves does it take?</h2>
+<p>Each extra disc doubles the work and adds one move. The fewest possible moves for <em>n</em> discs is 2<sup><em>n</em></sup> &minus; 1:</p>
+<ul>
+<li>3 discs: 7 moves</li>
+<li>4 discs: 15 moves</li>
+<li>5 discs: 31 moves</li>
+<li>6 discs: 63 moves</li>
+<li>8 discs: 255 moves</li>
+<li>10 discs: 1,023 moves</li>
+</ul>
+<p>There is an old story about monks moving a tower of 64 golden discs, and the world ending when they finish. At one move per second, 64 discs would take more than 580 billion years, so there is no need to worry.</p>
+
+<h2>A shortcut you can use without thinking</h2>
+<p>The recursive method is great for understanding, but there is an even simpler rule for playing:</p>
+<ul>
+<li><strong>On every odd move</strong> (1st, 3rd, 5th&hellip;), move the smallest disc one peg along in the same direction every time.</li>
+<li><strong>On every even move</strong>, make the only legal move that does not involve the smallest disc.</li>
+</ul>
+<p>Which direction should the smallest disc travel? If the number of discs is odd, move it toward the target peg first (A to C, then C to B, then B to A, and so on). If the number of discs is even, move it toward the spare peg first (A to B, then B to C, then C to A).</p>
+<p>On the even moves there is always exactly one legal move that leaves the smallest disc alone, so you never have to choose. Follow these two rules and the tower will build itself on the target peg in the minimum number of moves.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Starting in the wrong direction.</strong> If the first disc goes the wrong way, you will end up with the tower on the spare peg. Check whether your disc count is odd or even before the first move.</li>
+<li><strong>Moving the small disc back where it came from.</strong> That undoes your last move and wastes two moves.</li>
+<li><strong>Losing track of the biggest disc.</strong> Whenever you feel lost, ask: where does the largest disc still out of place need to go, and what is in its way?</li>
+</ul>
+
+<h2>Try it yourself</h2>
+<p>In Puzzle (BSMIB), Tower of Hanoi has 50 levels that get harder step by step, so you can practise the pattern on small towers before the big ones. Each level can earn up to three stars. If you enjoy this kind of thinking, you might like <a href="/guides/logic-puzzle-tips/">my tips for getting better at logic puzzles</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.bsmib.puzzle" rel="noopener" aria-label="Get Puzzle (BSMIB) on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2cc3ff" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffc94d" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.7 0-2.2z"/><path fill="#ff4f8b" d="M3.6 21.8 13.4 12l3.4 3.4-11.9 6.7c-.5.2-.9.1-1.3-.3z"/><path fill="#36d27a" d="M3.6 2.2c.4-.4.8-.5 1.3-.3l11.9 6.7-3.4 3.4z"/></svg><span><small>Get it on</small>Google Play</span></a><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>
