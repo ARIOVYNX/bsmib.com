@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Escape: how to clear every shape | BSMIB</title>
+<meta name="description" content="How Block Escape works, how to read each block&#39;s arrow and colour, and my step-by-step method for clearing big 3D shapes without a bump.">
+<link rel="canonical" href="https://bsmib.com/guides/block-escape-guide/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Block Escape: how to clear every shape | BSMIB">
+<meta property="og:description" content="How Block Escape works, how to read each block&#39;s arrow and colour, and my step-by-step method for clearing big 3D shapes without a bump.">
+<meta property="og:url" content="https://bsmib.com/guides/block-escape-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=d0d48e8be2">
+<link rel="stylesheet" href="/assets/theme.css?v=d0d48e8be2">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Block Escape: how to clear every shape</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 5 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Block Escape was one of the first puzzles I built for <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a>, and it is still the one I open when I want a calm five minutes. The idea fits in one sentence: a shape made of little blocks sits in front of you, every block has an arrow, and you have to clear the whole shape by tapping blocks so they fly out the way their arrow points. Simple to learn, but the later levels turn into proper planning puzzles. This guide explains exactly how the puzzle works and the habits that help me clear big shapes without a single bump.</p>
+
+<h2>The rules, exactly as the game uses them</h2>
+<ul>
+<li>Every block can move in one direction only: the way its arrow points. There are six possible directions, because the shape is 3D: left, right, up, down, towards you and away from you.</li>
+<li>Tap a block. If nothing stands between it and the edge of the shape, it slides out and disappears.</li>
+<li>If another block is in the way, your block moves forward, bumps into it and springs back. That bump counts as a mistake.</li>
+<li>You win when every block is gone.</li>
+</ul>
+<p>Your stars depend only on mistakes: no bumps gives three stars, one or two bumps gives two, and three or more gives one. There is no timer, so there is never a reason to rush.</p>
+
+<h2>Reading a block</h2>
+<p>Each block shows its direction on several faces at once, which helps a lot when you are looking at the shape from an angle. On the side faces you see an arrow pointing the way the block will travel. The face the block will leave through shows a round target mark, and the face on the opposite side is plain. So if you are looking straight at a target mark, that block is coming towards you. If you see a plain face, the block is heading away from you, deeper into the shape.</p>
+<p>There is a second clue that took players a while to notice: <strong>blocks that move in the same direction share the same colour</strong>. Once you know that, you can scan a whole shape by colour instead of reading every arrow. If all the blocks heading towards the camera are one colour, you can spot every one of them in a glance.</p>
+
+<h2>How the levels grow</h2>
+<p>Block Escape has its own path of 50 levels in the puzzle library, and they get harder one by one. Every tenth level is a Challenge, a step up, with a slightly easier level straight after it so you get a breather. The first levels are small boxes of around twenty blocks. By the end of the path a shape can hold a couple of hundred.</p>
+<p>The shapes change too. Early on they are always neat boxes. Later you meet rounded balls, staircase shapes, and hollow frames with tunnels running through them. The hollow ones are the sneakiest, because some blocks sit inside the frame where you can only see them by turning the shape.</p>
+<p>One thing I want every player to know: <strong>every level can be cleared</strong>. When I generate a level, I build a valid removal order first and only then give the blocks their arrows, so there is always a way out. On harder levels I deliberately point blocks through others that must leave first, which creates long chains and very few free blocks at the start.</p>
+
+<h2>My method for a clean clear</h2>
+<h3>1. Turn the shape all the way round first</h3>
+<p>Drag to rotate before you tap anything. A block that looks free from the front may have a neighbour behind it that you can't see. I do one full turn on every level and a couple of turns on the hollow ones.</p>
+
+<h3>2. Start on the outside</h3>
+<p>The blocks most likely to be free sit on the surface of the shape and point outwards, away from the middle. Look at each face in turn and ask: which blocks here point straight out of this face? On a face you are looking at directly, those are the ones showing the round target mark. Any of those with nothing in front of them can go now.</p>
+
+<h3>3. Follow the line before you tap</h3>
+<p>Before tapping a block, run your eye along its arrow all the way to the edge of the shape. Every block on that line has to be gone first. This one habit removes almost all of my bumps. It takes a second, and a bump costs you a star.</p>
+
+<h3>4. Think in chains</h3>
+<p>On harder levels most blocks are waiting for something. When you clear a block, look at the blocks whose path it was blocking: they may be free now. I often find that clearing one block opens a whole line, and I can tap three or four in a row.</p>
+
+<h3>5. Peel the shape layer by layer</h3>
+<p>For the big shapes, I clear one face at a time rather than jumping around. As the outer layer comes off, the next layer becomes the surface, and the same "start on the outside" rule applies again.</p>
+
+<h3>6. Watch for blocks that point inwards</h3>
+<p>A block on the surface whose plain face is towards you points into the shape. It will be one of the last blocks out, because its whole path runs through the middle. Don't waste time on it early.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Tapping by colour alone.</strong> The colour tells you the direction, not whether the way is clear. Always check the line.</li>
+<li><strong>Forgetting the back.</strong> The most common bump I see is a block pointing away from the camera with a hidden neighbour behind it.</li>
+</ul>
+
+<h2>When to use a hint</h2>
+<p>A hint in Block Escape removes one free block for you. It doesn't count as a mistake, so it is a fair way out when you have turned the shape round twice and truly can't find a free block. After using one, look at where the block was and ask why you missed it. Usually it was on a face you hadn't checked.</p>
+<p>If you enjoy this kind of planning, the same thinking helps in Ice Slide and Box Push. I collected tips for those, and for many other puzzles in the game, in my guide to <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a>. And if you want a puzzle with a perfect method, try <a href="/guides/tower-of-hanoi-solution/">the Tower of Hanoi</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.bsmib.puzzle" rel="noopener" aria-label="Get Puzzle (BSMIB) on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2cc3ff" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffc94d" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.7 0-2.2z"/><path fill="#ff4f8b" d="M3.6 21.8 13.4 12l3.4 3.4-11.9 6.7c-.5.2-.9.1-1.3-.3z"/><path fill="#36d27a" d="M3.6 2.2c.4-.4.8-.5 1.3-.3l11.9 6.7-3.4 3.4z"/></svg><span><small>Get it on</small>Google Play</span></a><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>
