@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number Pyramid: how to fill every block without guessing | BSMIB</title>
+<meta name="description" content="The rules of Number Pyramid, how the stars work, and my method for working up and down the pyramid, with a worked example.">
+<link rel="canonical" href="https://bsmib.com/guides/number-pyramid-guide/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Number Pyramid: how to fill every block without guessing | BSMIB">
+<meta property="og:description" content="The rules of Number Pyramid, how the stars work, and my method for working up and down the pyramid, with a worked example.">
+<meta property="og:url" content="https://bsmib.com/guides/number-pyramid-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=66457c6167">
+<link rel="stylesheet" href="/assets/theme.css?v=66457c6167">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Number Pyramid: how to fill every block without guessing</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 5 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Number Pyramid looks like a maths test, but it is really a logic puzzle. The only sum you ever do is adding or taking away two numbers, and the challenge is working out which block to look at next. It is one of the calmer puzzles in <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a>, and a good one to play when you want to think clearly without a timer pushing you. Here are the rules, how the stars work, and the method I use on every pyramid.</p>
+
+<h2>The rules</h2>
+<ul>
+<li>The pyramid is built from rows of blocks. The bottom row is the widest, and each row above has one block fewer, up to a single block at the top.</li>
+<li>Every block is the sum of the two blocks directly under it.</li>
+<li>Yellow blocks show their number. Blocks with a question mark are the ones you fill in.</li>
+<li>Tap a question mark block to select it, then pick its number from the four choices at the bottom of the screen.</li>
+<li>The level is solved when there are no question marks left.</li>
+</ul>
+<p>Number Pyramid unlocks at level 721. The early pyramids have three rows and small numbers on the bottom. Later ones grow to six rows, with bottom numbers up to fifteen, which means the block at the top can run into the hundreds.</p>
+
+<h2>How the stars work</h2>
+<p>Stars are about accuracy, not speed. If you pick a wrong number, that choice is greyed out and it counts as a mistake. Finish with no mistakes for three stars, with one or two mistakes for two stars, and with more than that for one star. Because the wrong options are all close to the real answer, guessing is a quick way to lose stars. It is always better to work the number out first and then look for it among the choices.</p>
+
+<h2>The key idea: every three blocks make a small triangle</h2>
+<p>Look at any two blocks side by side and the block resting on top of them. Those three blocks make a little triangle, and the rule ties them together: top equals left plus right. That means if you know any two of the three, you can always find the third:</p>
+<ul>
+<li><strong>Going up:</strong> you know both bottom blocks. Add them to get the top.</li>
+<li><strong>Going down:</strong> you know the top and one bottom block. Take the bottom block away from the top to get the other one.</li>
+</ul>
+<p>Most beginners only think of going up, and then get stuck when the bottom row has gaps. Going down is just as important. Many pyramids are deliberately built so that you have to work downwards at least once.</p>
+<p>The good news is that my game only makes pyramids that can be solved one small triangle at a time. You will never need to guess or hold several unknowns in your head at once. There is always at least one question mark that can be worked out right now. Your job is to find it.</p>
+
+<h2>My method</h2>
+<h3>1. Scan for a triangle with two numbers</h3>
+<p>Pick a question mark and check its triangles. A block can belong to up to three of them: the one where it sits on top of two blocks, and the ones where it is a bottom block next to a neighbour, under a block above. If any of those triangles has two numbers already showing, you have your answer.</p>
+<h3>2. Work it out before you look at the choices</h3>
+<p>Do the sum first, then find it in the list. If you look at the choices first, a number that is close to what you expect can feel right when it isn't.</p>
+<h3>3. Check the last digit</h3>
+<p>On big pyramids the sums get larger, and it is easy to slip by one or two. A quick check I use: add or take away only the last digits. If the blocks are 38 and 47, the answer must end in 5, because 8 plus 7 is 15. Often only one of the four choices ends in the right digit, which settles it straight away.</p>
+<h3>4. Let each answer lead to the next</h3>
+<p>Every block you fill in gives you a new known number, and that usually completes another triangle next to it. Once you have a foothold, a pyramid tends to fall in a chain, one block after another along a row or up a side.</p>
+
+<h2>A worked example</h2>
+<p>Here is a small three-row pyramid. The bottom row reads 4, ?, 2. The middle row reads ?, 7. The top block is a question mark.</p>
+<ul>
+<li>The top block sits on the two middle blocks, but one of them is unknown, so I can't start there.</li>
+<li>The middle block 7 sits on the second and third bottom blocks: ? and 2. That triangle has two numbers, 7 on top and 2 below. Going down, the missing block is 7 minus 2, which is 5.</li>
+<li>Now the bottom row is complete: 4, 5, 2. The first middle block sits on 4 and 5, so it is 9.</li>
+<li>The top block sits on 9 and 7, so it is 16.</li>
+</ul>
+<p>Notice how the first step had to go down. If I had only looked for two known blocks side by side, I would have found nothing to do.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Adding the wrong pair.</strong> A block sits on the two blocks directly beneath it, slightly to its left and right, not on the block straight below and its neighbour on one side only. On a six-row pyramid it is worth tracing the pair with your finger.</li>
+<li><strong>Taking away the wrong way round.</strong> When going down, it is always the top minus the known bottom block. The answer can never be bigger than the top.</li>
+<li><strong>Starting at the top.</strong> The top block is usually the last thing you can work out, because it needs everything under it. Start where the numbers are.</li>
+</ul>
+
+<h2>When you are stuck</h2>
+<p>If you can't see a move, go through every question mark one at a time and check all of its triangles. One of them will have two numbers; my game guarantees it. If you still need help, the lightbulb button fills in one block that can be worked out from what is showing, so you can see where the next step was hiding.</p>
+<p>Number Pyramid is a gentle introduction to the kind of step-by-step reasoning that bigger logic puzzles use. If you enjoy it, try my <a href="/guides/number-place-sudoku-guide/">Number Place guide</a> next, and my <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a> for habits that help with every puzzle in the game.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.bsmib.puzzle" rel="noopener" aria-label="Get Puzzle (BSMIB) on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#2cc3ff" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#ffc94d" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.8-.5.8-1.7 0-2.2z"/><path fill="#ff4f8b" d="M3.6 21.8 13.4 12l3.4 3.4-11.9 6.7c-.5.2-.9.1-1.3-.3z"/><path fill="#36d27a" d="M3.6 2.2c.4-.4.8-.5 1.3-.3l11.9 6.7-3.4 3.4z"/></svg><span><small>Get it on</small>Google Play</span></a><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/chess-piece-values-and-trades/">Chess piece values and when to trade</a></li><li><a href="/guides/river-crossing-guide/">River Crossing: how to get everything across safely</a></li><li><a href="/guides/ludo-2-players-vs-4-players/">Ludo with 2 players vs 4 players: how strategy changes</a></li><li><a href="/guides/color-sort-guide/">Color Sort: how to sort every tube without getting stuck</a></li><li><a href="/guides/laser-mirrors-guide/">Laser Mirrors: how to bounce the beam to the gem</a></li><li><a href="/guides/forks-pins-and-skewers/">Forks, pins and skewers: the three tactics that win games</a></li><li><a href="/guides/ice-slide-guide/">Ice Slide: how to stop the puck on the star</a></li><li><a href="/guides/lights-cube-guide/">Lights Cube: how to turn every light off</a></li><li><a href="/guides/ludo-safe-squares-explained/">Ludo safe squares explained (and why my game has no blocks)</a></li><li><a href="/guides/mine-finder-guide/">Mine Finder and Mine Finder Cube: solve without guessing</a></li><li><a href="/guides/basic-chess-endgames/">Basic chess endgames: king and queen, king and rook</a></li><li><a href="/guides/pipe-cube-guide/">Pipe Cube: how to connect every pipe</a></li><li><a href="/guides/box-push-guide/">Box Push: how to avoid dead ends</a></li><li><a href="/guides/common-ludo-mistakes/">The 8 most common Ludo mistakes</a></li><li><a href="/guides/block-escape-guide/">Block Escape: how to clear every shape</a></li><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>
