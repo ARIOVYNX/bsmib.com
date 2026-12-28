@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futoshiki: how to read the signs and solve every grid | BSMIB</title>
+<meta name="description" content="The rules of Futoshiki, how the grids grow from 4 by 4 to 6 by 6, how to read sign chains, and my solving order with a worked example.">
+<link rel="canonical" href="https://bsmib.com/guides/futoshiki-guide/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Futoshiki: how to read the signs and solve every grid | BSMIB">
+<meta property="og:description" content="The rules of Futoshiki, how the grids grow from 4 by 4 to 6 by 6, how to read sign chains, and my solving order with a worked example.">
+<meta property="og:url" content="https://bsmib.com/guides/futoshiki-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=a36820bcea">
+<link rel="stylesheet" href="/assets/theme.css?v=a36820bcea">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Futoshiki: how to read the signs and solve every grid</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 5 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Futoshiki is a Japanese number puzzle whose name means something like "not equal", and it is one of the "Hard" puzzles in <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a>. If you have played sudoku you already know half of it: every row and every column must hold each number once. The other half is what makes it special. Little greater-than and less-than signs sit between some of the squares, and they must all be true. Here are the rules, how the grids grow, and how I read the signs.</p>
+
+<h2>The rules</h2>
+<p>The grid is a square of N by N squares. Fill every empty square with a number from 1 to N so that:</p>
+<ul>
+<li><strong>each row contains every number exactly once</strong>,</li>
+<li><strong>each column contains every number exactly once</strong>, and</li>
+<li><strong>every sign between two squares is true</strong>.</li>
+</ul>
+<p>The signs point both ways. Between two squares side by side you will see &lt; or &gt;. Between two squares one above the other you will see an arrow shape, ∧ or ∨. The pointed end always faces the smaller number, just like in maths: in "A &lt; B" the point is at A. There are no boxes, as in sudoku: only rows and columns.</p>
+<p>To play, tap an empty square and then tap a number in the row of buttons underneath. A correct number stays on the board. A wrong number isn't accepted and counts as a mistake. Your stars come from mistakes: none gives three stars, one or two gives two, and three or more gives one.</p>
+
+<h2>How the levels grow</h2>
+<p>Futoshiki has its own path of 50 levels. The first levels are 4 by 4, the middle of the path is 5 by 5, and the last stretch is 6 by 6. Every tenth level is a Challenge that is a little harder than its neighbours.</p>
+<p>When I build a level, I start with a sign between every pair of neighbours and a few numbers, then remove as many numbers as I can, and then remove every sign that isn't needed. I only keep a removal if the puzzle still has <strong>exactly one solution</strong>. So every sign you see is there for a reason, and you never need to guess. Early levels get a few extra numbers to help you start.</p>
+
+<h2>Reading the signs</h2>
+<p>The trick to Futoshiki is to treat each sign as a limit on both squares, not just a comparison.</p>
+<h3>The ends of the range</h3>
+<p>A square that is smaller than its neighbour can never hold the biggest number, N. A square that is bigger than its neighbour can never hold 1. On a 4 by 4 grid that already removes a quarter of the options from every square that touches a sign.</p>
+<h3>Chains</h3>
+<p>Signs often link up into chains, such as A &lt; B &lt; C. Count the steps. If a square has two squares above it in a chain, it can be at most N minus 2. If it has two below it, it must be at least 3. A full chain of N squares along a row, all pointing the same way, is solved straight away: it must be 1, 2, 3 and so on in order. Chains can also bend round a corner from a row into a column, and they still work.</p>
+<h3>Squares that are trapped</h3>
+<p>Look for a square that is bigger than one neighbour and smaller than another. It can't be 1 and it can't be N, so on a 4 by 4 grid it is a 2 or a 3. Squares squeezed like this are often the first ones to fall.</p>
+
+<h2>A worked example</h2>
+<p>Here is the kind of reasoning I use, on a 4 by 4 grid. Say a row has four squares, A, B, C and D from left to right, with the signs A &lt; B and B &lt; C. Further down D's column there is already a 1.</p>
+<ol>
+<li>A is at the bottom of a chain of three, so A can only be 1 or 2. B is in the middle, so it is 2 or 3. C is at the top, so it is 3 or 4.</li>
+<li>Now suppose A were 2. Then B and C would have to be 3 and 4, and the only number left for D would be 1.</li>
+<li>But D's column already has a 1. So A can't be 2, which means <strong>A is 1</strong>.</li>
+</ol>
+<p>Notice that I didn't need to know B, C or D yet. That is typical of Futoshiki: you combine one sign chain with one clue from a column, and a square that looked wide open has only one answer. Once A is 1, the 1 is used up in A's column as well, and that often unlocks the next square.</p>
+
+<h2>My solving order</h2>
+<ol>
+<li><strong>Start with the given numbers.</strong> Cross each one off its row and column, just as you would in sudoku.</li>
+<li><strong>Mark the extremes.</strong> Go round the signs and note which squares can't be 1 and which can't be N.</li>
+<li><strong>Follow every chain.</strong> Count how long it is and tighten the range of each square in it.</li>
+<li><strong>Look for a lonely number.</strong> In each row and column, ask where the 1 can go and where the N can go. Because so many squares can't hold the extremes, there is often only one place left.</li>
+<li><strong>Repeat after every number you place.</strong> A new number changes its row, its column and every sign it touches.</li>
+</ol>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Reading a sign backwards.</strong> This is by far the most common mistake. Say it out loud if it helps: "the point is at the small one".</li>
+<li><strong>Forgetting the vertical signs.</strong> The ∧ and ∨ signs are easier to miss than &lt; and &gt;, but they are just as important.</li>
+</ul>
+
+<h2>Hints</h2>
+<p>A hint fills in the correct number for the square you have selected, or for the first empty square if none is selected, and shows it in green. My advice is to select the square you are stuck on before you use one, then look at the signs around it and work out why that number had to go there.</p>
+<p>If you like Futoshiki, you will probably enjoy my guide to <a href="/guides/number-place-sudoku-guide/">Number Place</a>, which uses the same row and column rule with boxes added. For habits that help with every kind of logic puzzle, read my <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/common-chess-mistakes/">The 10 most common beginner chess mistakes</a></li><li><a href="/guides/skyscrapers-guide/">Skyscrapers: what the edge numbers tell you</a></li><li><a href="/guides/key-maze-guide/">Key Maze: how to collect every key in the fewest moves</a></li><li><a href="/guides/color-beams-guide/">Colour Beams: how to guide two lasers with shared mirrors</a></li><li><a href="/guides/ludo-online-tips/">Playing Ludo online: tips for quick play and tables</a></li><li><a href="/guides/number-pyramid-guide/">Number Pyramid: how to fill every block without guessing</a></li><li><a href="/guides/chess-piece-values-and-trades/">Chess piece values and when to trade</a></li><li><a href="/guides/river-crossing-guide/">River Crossing: how to get everything across safely</a></li><li><a href="/guides/ludo-2-players-vs-4-players/">Ludo with 2 players vs 4 players: how strategy changes</a></li><li><a href="/guides/color-sort-guide/">Color Sort: how to sort every tube without getting stuck</a></li><li><a href="/guides/laser-mirrors-guide/">Laser Mirrors: how to bounce the beam to the gem</a></li><li><a href="/guides/forks-pins-and-skewers/">Forks, pins and skewers: the three tactics that win games</a></li><li><a href="/guides/ice-slide-guide/">Ice Slide: how to stop the puck on the star</a></li><li><a href="/guides/lights-cube-guide/">Lights Cube: how to turn every light off</a></li><li><a href="/guides/ludo-safe-squares-explained/">Ludo safe squares explained (and why my game has no blocks)</a></li><li><a href="/guides/mine-finder-guide/">Mine Finder and Mine Finder Cube: solve without guessing</a></li><li><a href="/guides/basic-chess-endgames/">Basic chess endgames: king and queen, king and rook</a></li><li><a href="/guides/pipe-cube-guide/">Pipe Cube: how to connect every pipe</a></li><li><a href="/guides/box-push-guide/">Box Push: how to avoid dead ends</a></li><li><a href="/guides/common-ludo-mistakes/">The 8 most common Ludo mistakes</a></li><li><a href="/guides/block-escape-guide/">Block Escape: how to clear every shape</a></li><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyscrapers: what the edge numbers tell you | BSMIB</title>
+<meta name="description" content="The rules of Skyscrapers, what each edge clue really means, the tallest-tower rule, and my step-by-step method with a worked example.">
+<link rel="canonical" href="https://bsmib.com/guides/skyscrapers-guide/">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Skyscrapers: what the edge numbers tell you | BSMIB">
+<meta property="og:description" content="The rules of Skyscrapers, what each edge clue really means, the tallest-tower rule, and my step-by-step method with a worked example.">
+<meta property="og:url" content="https://bsmib.com/guides/skyscrapers-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=a36820bcea">
+<link rel="stylesheet" href="/assets/theme.css?v=a36820bcea">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Skyscrapers: what the edge numbers tell you</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 5 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Skyscrapers is one of my favourite puzzles in <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a>: every number you place grows into a little coloured tower, and by the end you have built a city. It is one of the "Hard" puzzles, but the idea behind it is very simple. Here are the rules, what the edge numbers really tell you, and my method, with a worked example.</p>
+
+<h2>The rules</h2>
+<p>The grid is N by N, and every square holds a tower with a height from 1 to N. Two rules apply:</p>
+<ul>
+<li><strong>Each row and each column contains every height exactly once.</strong></li>
+<li><strong>A number on the edge says how many towers you can see</strong> when you look into that row or column from that side.</li>
+</ul>
+<p>Taller towers hide shorter ones behind them. Imagine standing at the edge and looking along the row. You always see the first tower. After that, you only see a tower if it is taller than every tower in front of it. So the row 2, 1, 4, 3 seen from the left shows you two towers: the 2 and the 4. The 1 is hidden behind the 2, and the 3 is hidden behind the 4.</p>
+<p>To play, tap an empty square and tap a height in the row of buttons below the grid. A correct height grows into a tower. A wrong one isn't accepted and counts as a mistake. Your stars come from mistakes: none gives three stars, one or two gives two, three or more gives one. Grey towers are given at the start.</p>
+
+<h2>How the levels grow</h2>
+<p>Skyscrapers has its own path of 50 levels. The first part of the path uses 4 by 4 cities, the middle uses 5 by 5, and the final levels are 6 by 6. Every tenth level is a Challenge. On the easier levels almost every edge number is shown. As you go on, I hide more of them, so some sides of the grid are left blank. A blank edge simply tells you nothing about that row or column. Every level still has <strong>exactly one solution</strong>: I only hide a number, or leave out a grey tower, if the answer stays unique.</p>
+
+<h2>What the edge numbers tell you</h2>
+<h3>A 1</h3>
+<p>If you can see only one tower, the first tower must be the tallest, N. Everything else is hidden behind it. So a 1 on the edge always puts N in the square right next to it.</p>
+<h3>N</h3>
+<p>If you can see every tower, they must stand in order from the shortest to the tallest: 1, 2, 3 and so on up to N. A clue of N fills the whole row or column at once.</p>
+<h3>Everything in between</h3>
+<p>For other clues, I use one rule that does most of the work. If the clue is C, then the tallest tower can't be in the first C minus 1 squares, because it would hide too much. More generally, the square that is K places from the edge can be at most N minus C plus K. On a 5 by 5 grid with a clue of 4, the first square can be at most 2, the second at most 3 and the third at most 4.</p>
+<h3>A 2</h3>
+<p>A clue of 2 means the first tower is not N, and that the tallest tower is the second one you see. It works best combined with the clue opposite.</p>
+
+<h2>A worked example</h2>
+<p>Take one row of a 4 by 4 grid. The clue on the left is 3 and the clue on the right is 2. Call the squares, from left to right, 1st, 2nd, 3rd and 4th.</p>
+<ol>
+<li>From the left, the clue of 3 means the 4 can't be in the 1st or 2nd square. So the 4 is in the 3rd or 4th square.</li>
+<li>From the right, the clue of 2 means the 4 can't be in the square nearest the right edge, the 4th. So <strong>the 4 goes in the 3rd square</strong>.</li>
+<li>Now look from the left again. The 4 in the 3rd square hides the 4th square completely. To see three towers, you must see both the 1st and the 2nd as well, so the 1st must be shorter than the 2nd.</li>
+<li>From the right you see the 4th square and then the 4: that is already two, so the right clue is happy whatever goes in the 4th square.</li>
+</ol>
+<p>That leaves three possible rows: 1, 2, 4, 3 or 1, 3, 4, 2 or 2, 3, 4, 1. I don't know which yet, but I have placed the 4 for certain and learned that the 1st square is smaller than the 2nd. One clue in the columns will usually decide the rest.</p>
+
+<h2>My solving order</h2>
+<ol>
+<li><strong>Place the easy towers.</strong> Every 1 on the edge gives you an N, and every N on the edge gives you a whole line.</li>
+<li><strong>Find the tallest towers.</strong> Each row and column has exactly one N. Use the "can't be within C minus 1 squares" rule to see where it can go. Placing all the Ns first is the single best habit in this puzzle.</li>
+<li><strong>Pair up opposite clues.</strong> Look at the left and right clues of a row together, or the top and bottom of a column, as in the example. Two clues on one line say far more than either does alone.</li>
+<li><strong>Then the second tallest.</strong> Once the Ns are in, the N minus 1 towers behave in a similar way, because only an N can hide them.</li>
+<li><strong>Finish with the row and column rule:</strong> which height is missing?</li>
+</ol>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Counting hidden towers.</strong> Only count a tower if it is taller than every tower in front of it. In the row 3, 1, 2 seen from the left you see just one tower, the 3.</li>
+<li><strong>Treating a blank edge as a zero.</strong> A missing number means no information, not "you see nothing".</li>
+</ul>
+
+<h2>Hints</h2>
+<p>A hint builds the correct tower in the square you have selected, or in the first empty square if none is selected. I use hints sparingly: select the square you are stuck on, take the hint, and then look at the clues on its row and column until you see why that height was the only one possible.</p>
+<p>Skyscrapers uses the same "every number once in each row and column" rule as my <a href="/guides/futoshiki-guide/">Futoshiki guide</a> covers, so the two make a good pair. For general habits that help on every logic puzzle, read my <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/futoshiki-guide/">Futoshiki: how to read the signs and solve every grid</a></li><li><a href="/guides/common-chess-mistakes/">The 10 most common beginner chess mistakes</a></li><li><a href="/guides/key-maze-guide/">Key Maze: how to collect every key in the fewest moves</a></li><li><a href="/guides/color-beams-guide/">Colour Beams: how to guide two lasers with shared mirrors</a></li><li><a href="/guides/ludo-online-tips/">Playing Ludo online: tips for quick play and tables</a></li><li><a href="/guides/number-pyramid-guide/">Number Pyramid: how to fill every block without guessing</a></li><li><a href="/guides/chess-piece-values-and-trades/">Chess piece values and when to trade</a></li><li><a href="/guides/river-crossing-guide/">River Crossing: how to get everything across safely</a></li><li><a href="/guides/ludo-2-players-vs-4-players/">Ludo with 2 players vs 4 players: how strategy changes</a></li><li><a href="/guides/color-sort-guide/">Color Sort: how to sort every tube without getting stuck</a></li><li><a href="/guides/laser-mirrors-guide/">Laser Mirrors: how to bounce the beam to the gem</a></li><li><a href="/guides/forks-pins-and-skewers/">Forks, pins and skewers: the three tactics that win games</a></li><li><a href="/guides/ice-slide-guide/">Ice Slide: how to stop the puck on the star</a></li><li><a href="/guides/lights-cube-guide/">Lights Cube: how to turn every light off</a></li><li><a href="/guides/ludo-safe-squares-explained/">Ludo safe squares explained (and why my game has no blocks)</a></li><li><a href="/guides/mine-finder-guide/">Mine Finder and Mine Finder Cube: solve without guessing</a></li><li><a href="/guides/basic-chess-endgames/">Basic chess endgames: king and queen, king and rook</a></li><li><a href="/guides/pipe-cube-guide/">Pipe Cube: how to connect every pipe</a></li><li><a href="/guides/box-push-guide/">Box Push: how to avoid dead ends</a></li><li><a href="/guides/common-ludo-mistakes/">The 8 most common Ludo mistakes</a></li><li><a href="/guides/block-escape-guide/">Block Escape: how to clear every shape</a></li><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>
