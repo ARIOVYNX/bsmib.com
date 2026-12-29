@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picture Logic: how to reveal the hidden picture | BSMIB</title>
+<meta name="description" content="The rules of Picture Logic (nonograms), the overlap trick, edge and full-line techniques, and a worked example.">
+<link rel="canonical" href="https://bsmib.com/guides/picture-logic-guide/">
+<meta name="msvalidate.01" content="6E140695B7B16BD123972C4FF457EB6C">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Picture Logic: how to reveal the hidden picture | BSMIB">
+<meta property="og:description" content="The rules of Picture Logic (nonograms), the overlap trick, edge and full-line techniques, and a worked example.">
+<meta property="og:url" content="https://bsmib.com/guides/picture-logic-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<meta property="og:site_name" content="BSMIB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Picture Logic: how to reveal the hidden picture | BSMIB">
+<meta name="twitter:description" content="The rules of Picture Logic (nonograms), the overlap trick, edge and full-line techniques, and a worked example.">
+<meta name="twitter:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Picture Logic: how to reveal the hidden picture","description":"The rules of Picture Logic (nonograms), the overlap trick, edge and full-line techniques, and a worked example.","url":"https://bsmib.com/guides/picture-logic-guide/","mainEntityOfPage":"https://bsmib.com/guides/picture-logic-guide/","image":"https://bsmib.com/assets/apps/puzzle.png","author":{"@type":"Person","name":"Shahriyar","url":"https://bsmib.com/about/"},"publisher":{"@type":"Organization","@id":"https://bsmib.com/#org","name":"BSMIB","url":"https://bsmib.com/"},"about":{"@type":"VideoGame","name":"Puzzle (BSMIB)","url":"https://puzzle.bsmib.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BSMIB","item":"https://bsmib.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://bsmib.com/guides/"},{"@type":"ListItem","position":3,"name":"Picture Logic: how to reveal the hidden picture","item":"https://bsmib.com/guides/picture-logic-guide/"}]}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=0497f70659">
+<link rel="stylesheet" href="/assets/theme.css?v=0497f70659">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Picture Logic: how to reveal the hidden picture</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 4 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Picture Logic is a puzzle where solving the numbers slowly reveals a hidden picture. You may know it by other names, such as nonograms or paint by numbers. In <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a> it trains focus: you need to keep track of many small facts at once. Here are the rules and the techniques that take you from small grids to big ones.</p>
+
+<h2>The rules</h2>
+<p>The board is a grid of empty squares. Next to each row, and above each column, there is a list of numbers. Each number is a group of filled squares in a line, and the groups appear in that order.</p>
+<ul>
+<li>A clue of <strong>3</strong> means three filled squares in a row, and nothing else filled in that line.</li>
+<li>A clue of <strong>2 1</strong> means a group of two, then a gap of at least one empty square, then a group of one.</li>
+<li>Groups are always separated by <strong>at least one empty square</strong>.</li>
+</ul>
+<p>Tap a square to fill it. If you fill a square that should be empty, it gets an ✕ and counts as a mistake, so think before you tap.</p>
+
+<h2>How the levels grow</h2>
+<p>Picture Logic has its own path of 50 levels. The first picture is a tiny 4 by 4. After that the grids grow from 5 by 5 up to 10 by 10. A 10 by 10 grid has a hundred squares and twenty clue lists, so it pays to have a method.</p>
+
+<h2>Technique 1: the overlap</h2>
+<p>This is the most useful idea in the whole puzzle. Take a line of 10 squares with the clue 7. Push the group as far left as it goes: it covers squares 1 to 7. Push it as far right as it goes: it covers squares 4 to 10. Squares 4 to 7 are filled in both cases, so they <strong>must</strong> be filled.</p>
+<p>A quick way to work it out: subtract the clue from the line length. Here 10 minus 7 is 3. Any group bigger than that has a sure middle part of (clue minus 3) squares. It works with several groups too: add up the groups plus one gap between each, and compare with the line length.</p>
+
+<h2>Technique 2: full lines and zero lines</h2>
+<p>If a clue plus its gaps exactly fills the line, the whole line is solved. For example, in a line of 5, the clue 2 2 fills it: two, gap, two. A clue of 5 in a line of 5 fills everything. And a line with no groups at all is completely empty.</p>
+
+<h2>Technique 3: using what other lines told you</h2>
+<p>Every square belongs to one row and one column. Once a column fills a square, that square becomes a fixed point in its row. Now the row's groups have less room to move, and the overlap idea works again on the smaller space. Picture Logic is a back-and-forth between rows and columns, each one giving the other a little more.</p>
+
+<h2>Technique 4: the edge</h2>
+<p>If the first filled square of a line is right at the edge, the first group must start there. So with a clue of 3 and a filled square on the edge, you can fill the next two squares too, and the square after them must be empty.</p>
+
+<h2>Technique 5: groups that are finished</h2>
+<p>When a group is complete, the squares on either side of it must be empty. And once every group in a line is placed, everything else in the line is empty. Mark those squares in your head so you don't fill them by mistake.</p>
+
+<h2>A worked example</h2>
+<ol>
+<li>A row of 8 has the clue 6. 8 minus 6 is 2, so the middle four squares, 3 to 6, must be filled.</li>
+<li>A column crossing square 2 of that row has the clue 1 and already has its one filled square elsewhere. So square 2 of our row is empty.</li>
+<li>With square 2 empty, the group of 6 can't start at square 1 or 2. It must be squares 3 to 8. The row is solved.</li>
+</ol>
+
+<h2>My solving order</h2>
+<ol>
+<li>Fill every full line and the overlaps of big clues.</li>
+<li>Switch to the other direction and repeat, using the squares you just filled.</li>
+<li>Close off finished groups.</li>
+<li>Go back and forth until the picture appears.</li>
+</ol>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Tapping on a hunch.</strong> A wrong square costs a mistake. Only fill squares you're sure about.</li>
+<li><strong>Forgetting the gap.</strong> Two groups always have at least one empty square between them.</li>
+<li><strong>Reading clues out of order.</strong> 1 3 is not the same as 3 1.</li>
+</ul>
+
+<h2>Hints</h2>
+<p>A hint makes one correct move for you. You get free hints every day and can earn more from optional videos. Use one when a big grid has gone quiet, then look at the row and column through that square and see what you missed.</p>
+<p>If you like Picture Logic, try <a href="/guides/mine-finder-guide/">Mine Finder</a>, another puzzle about reading numbers around squares, and my <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/star-battle-guide/">Star Battle: how to place every star without guessing</a></li><li><a href="/guides/ludo-history/">Ludo history: from Pachisi to your phone</a></li><li><a href="/guides/tents-guide/">Tents: how to place a tent next to every tree</a></li><li><a href="/guides/how-to-castle-in-chess/">How to castle in chess, and when you shouldn&#39;t</a></li><li><a href="/guides/bridges-guide/">Bridges: how to connect every island</a></li><li><a href="/guides/ludo-house-rules/">Ludo rules around the world: house rules and variations</a></li><li><a href="/guides/light-up-guide/">Light Up: how to light every square</a></li><li><a href="/guides/pawn-structure-basics/">Pawn structure basics for beginners</a></li><li><a href="/guides/math-cages-guide/">Math Cages: how to solve every cage</a></li><li><a href="/guides/cross-sums-guide/">Cross Sums: the magic sums that solve every grid</a></li><li><a href="/guides/ludo-computer-players/">How Ludo computer players think (Easy, Medium, Hard)</a></li><li><a href="/guides/loop-line-guide/">Loop Line: patterns that draw the loop for you</a></li><li><a href="/guides/chess-move-checklist/">How to think about a move: a simple chess checklist</a></li><li><a href="/guides/pearl-loop-guide/">Pearl Loop: black and white pearl patterns</a></li><li><a href="/guides/islands-guide/">Islands: how to paint the sea around every island</a></li><li><a href="/guides/ludo-probability/">Ludo probability: how often you roll a 6</a></li><li><a href="/guides/shaded-rooms-guide/">Shaded Rooms: how to shade every room</a></li><li><a href="/guides/stalemate-in-chess/">Stalemate tricks and how to avoid them</a></li><li><a href="/guides/rectangles-guide/">Rectangles: how to cut the grid into the right shapes</a></li><li><a href="/guides/futoshiki-guide/">Futoshiki: how to read the signs and solve every grid</a></li><li><a href="/guides/common-chess-mistakes/">The 10 most common beginner chess mistakes</a></li><li><a href="/guides/skyscrapers-guide/">Skyscrapers: what the edge numbers tell you</a></li><li><a href="/guides/key-maze-guide/">Key Maze: how to collect every key in the fewest moves</a></li><li><a href="/guides/color-beams-guide/">Colour Beams: how to guide two lasers with shared mirrors</a></li><li><a href="/guides/ludo-online-tips/">Playing Ludo online: tips for quick play and tables</a></li><li><a href="/guides/number-pyramid-guide/">Number Pyramid: how to fill every block without guessing</a></li><li><a href="/guides/chess-piece-values-and-trades/">Chess piece values and when to trade</a></li><li><a href="/guides/river-crossing-guide/">River Crossing: how to get everything across safely</a></li><li><a href="/guides/ludo-2-players-vs-4-players/">Ludo with 2 players vs 4 players: how strategy changes</a></li><li><a href="/guides/color-sort-guide/">Color Sort: how to sort every tube without getting stuck</a></li><li><a href="/guides/laser-mirrors-guide/">Laser Mirrors: how to bounce the beam to the gem</a></li><li><a href="/guides/forks-pins-and-skewers/">Forks, pins and skewers: the three tactics that win games</a></li><li><a href="/guides/ice-slide-guide/">Ice Slide: how to stop the puck on the star</a></li><li><a href="/guides/lights-cube-guide/">Lights Cube: how to turn every light off</a></li><li><a href="/guides/ludo-safe-squares-explained/">Ludo safe squares explained (and why my game has no blocks)</a></li><li><a href="/guides/mine-finder-guide/">Mine Finder and Mine Finder Cube: solve without guessing</a></li><li><a href="/guides/basic-chess-endgames/">Basic chess endgames: king and queen, king and rook</a></li><li><a href="/guides/pipe-cube-guide/">Pipe Cube: how to connect every pipe</a></li><li><a href="/guides/box-push-guide/">Box Push: how to avoid dead ends</a></li><li><a href="/guides/common-ludo-mistakes/">The 8 most common Ludo mistakes</a></li><li><a href="/guides/block-escape-guide/">Block Escape: how to clear every shape</a></li><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>

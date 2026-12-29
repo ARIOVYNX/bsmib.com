@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridges: how to connect every island | BSMIB</title>
+<meta name="description" content="The rules of Bridges, how to count bridges, the connection rule that solves most grids, and my step-by-step solving order.">
+<link rel="canonical" href="https://bsmib.com/guides/bridges-guide/">
+<meta name="msvalidate.01" content="6E140695B7B16BD123972C4FF457EB6C">
+<meta name="theme-color" content="#1f0f4d">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bridges: how to connect every island | BSMIB">
+<meta property="og:description" content="The rules of Bridges, how to count bridges, the connection rule that solves most grids, and my step-by-step solving order.">
+<meta property="og:url" content="https://bsmib.com/guides/bridges-guide/">
+<meta property="og:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<meta property="og:site_name" content="BSMIB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bridges: how to connect every island | BSMIB">
+<meta name="twitter:description" content="The rules of Bridges, how to count bridges, the connection rule that solves most grids, and my step-by-step solving order.">
+<meta name="twitter:image" content="https://bsmib.com/assets/apps/puzzle.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Bridges: how to connect every island","description":"The rules of Bridges, how to count bridges, the connection rule that solves most grids, and my step-by-step solving order.","url":"https://bsmib.com/guides/bridges-guide/","mainEntityOfPage":"https://bsmib.com/guides/bridges-guide/","image":"https://bsmib.com/assets/apps/puzzle.png","author":{"@type":"Person","name":"Shahriyar","url":"https://bsmib.com/about/"},"publisher":{"@type":"Organization","@id":"https://bsmib.com/#org","name":"BSMIB","url":"https://bsmib.com/"},"about":{"@type":"VideoGame","name":"Puzzle (BSMIB)","url":"https://puzzle.bsmib.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"BSMIB","item":"https://bsmib.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://bsmib.com/guides/"},{"@type":"ListItem","position":3,"name":"Bridges: how to connect every island","item":"https://bsmib.com/guides/bridges-guide/"}]}]}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=0497f70659">
+<link rel="stylesheet" href="/assets/theme.css?v=0497f70659">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9465467725067279" crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cd6003b749b3478eb9896bb2e62b722a"}'></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a>
+<nav class="nav" aria-label="Main"><a href="/#games">Games</a><a href="/guides/" aria-current="page">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero lattice"><div class="wrap"><p class="crumb"><a href="/guides/">Guides</a> / Puzzle (BSMIB)</p><h1>Bridges: how to connect every island</h1><p class="g-byline">By Shahriyar &middot; December 2026 &middot; 4 min read</p></div></section>
+<div class="wrap"><article class="prose guide">
+<p>Bridges is a puzzle about planning. You have a sea full of numbered islands, and you need to join them all into one network with straight bridges. In <a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a> it is one of the puzzles that trains planning more than pure logic, because you often have to think about the whole map before the next bridge becomes clear. Here are the rules and the ideas I use.</p>
+
+<h2>The rules</h2>
+<ul>
+<li><strong>Each island's number</strong> says exactly how many bridges touch it.</li>
+<li><strong>Bridges are straight</strong>, horizontal or vertical, and go from one island to the next island in that direction.</li>
+<li><strong>Two islands can be joined by one or two bridges</strong>, never more.</li>
+<li><strong>Bridges never cross</strong> each other.</li>
+<li><strong>Every island must be connected</strong>, so you can travel from any island to any other.</li>
+</ul>
+<p>To build a bridge, tap an island and then another island in a straight line. Tap the same pair again to make it a double bridge, and a third time to remove it.</p>
+
+<h2>How the levels grow</h2>
+<p>Bridges has its own path of 50 levels. The first map is small with just a few islands. After that the sea grows from 6 by 6 up to 10 by 10, and the number of islands climbs to around sixteen on the hardest levels. Every tenth level is a Challenge.</p>
+
+<h2>Counting: the main tool</h2>
+<p>Most of Bridges comes down to comparing an island's number with how many bridges it could possibly have. Each neighbour can give at most two bridges.</p>
+<h3>Full islands</h3>
+<ul>
+<li>An island with <strong>one neighbour</strong> and a 2 needs a double bridge to it. With a 1, a single bridge.</li>
+<li>An island with <strong>two neighbours</strong> and a 4 needs double bridges to both.</li>
+<li>An island with <strong>three neighbours</strong> and a 6, or <strong>four neighbours</strong> and an 8, also needs doubles everywhere.</li>
+</ul>
+<h3>Islands that need at least one bridge each way</h3>
+<p>This is the idea that unlocks most grids. An island with two neighbours and a 3 can't put all three bridges on one side, because the most one side can take is two. So it has <strong>at least one bridge to each neighbour</strong>. In the same way, a 5 with three neighbours and a 7 with four neighbours must reach every neighbour at least once. Draw those single bridges straight away, then work out the extra ones later.</p>
+<h3>Neighbours that are already full</h3>
+<p>When an island has all its bridges, it stops being an option for everyone around it. That often turns a neighbour into a "full island" with only one way to finish.</p>
+
+<h2>The connection rule</h2>
+<p>The rule that everything must join up is easy to forget, but it solves a lot. Two islands showing 1 next to each other can't be joined to each other, because then they would form a little closed pair with nothing else attached. The same goes for two 2s joined by a double bridge. So if a 1 has two neighbours and one of them is also a 1, its bridge must go to the other one.</p>
+<p>Later in a level, look for groups of islands that are already full except for one last bridge. That bridge has to link the group to the rest of the map, which often tells you exactly where it goes.</p>
+
+<h2>Crossing bridges</h2>
+<p>Every bridge you draw blocks the sea it crosses. A long horizontal bridge can cut off two islands above and below from each other. When an island seems to have several options, check whether some of them are already blocked by a bridge in the way.</p>
+
+<h2>A worked example</h2>
+<ol>
+<li>A 4 in a corner has two neighbours, one to the right and one below. It needs double bridges to both.</li>
+<li>The island below it shows a 3 and now has two bridges from the 4. It needs one more, and its only other neighbour is to the right, so a single bridge goes there.</li>
+<li>That right-hand island shows a 1, so it's now full. The island above it, which might have used it, must look elsewhere.</li>
+</ol>
+
+<h2>My solving order</h2>
+<ol>
+<li>Fill every island whose number equals its maximum possible bridges.</li>
+<li>Draw the "at least one each way" bridges for 3s with two neighbours, 5s with three and 7s with four.</li>
+<li>Use the connection rule on 1s and 2s that sit next to each other.</li>
+<li>After each bridge, check who became full and who got cut off.</li>
+<li>Near the end, make sure the whole map is joined into one piece.</li>
+</ol>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Closing off a small group</strong> that can't reach the rest. Every island must be connected.</li>
+<li><strong>Forgetting a bridge blocks the sea.</strong> Bridges can't cross, so a new bridge may remove an option somewhere else.</li>
+<li><strong>Miscounting doubles.</strong> A double bridge counts as two for both islands it joins.</li>
+</ul>
+
+<h2>Hints</h2>
+<p>If you're stuck, a hint makes one correct move for you, either adding a missing bridge or removing a wrong one. You get free hints every day and can earn more with optional videos.</p>
+<p>For a planning puzzle of a different kind, try my <a href="/guides/river-crossing-guide/">River Crossing guide</a>, and for general habits read my <a href="/guides/logic-puzzle-tips/">logic puzzle tips</a>.</p>
+<aside class="guide-cta"><img src="/assets/apps/puzzle.png" alt="" width="64" height="64"><div><h2>Puzzle (BSMIB)</h2><p>80 kinds of 3D puzzles. 4,000 levels. One game.</p><div class="actions"><a class="btn btn-web" href="https://puzzle.bsmib.com/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Play in browser</a></div></div></aside>
+<h2>More guides</h2><ul class="guide-more"><li><a href="/guides/star-battle-guide/">Star Battle: how to place every star without guessing</a></li><li><a href="/guides/ludo-history/">Ludo history: from Pachisi to your phone</a></li><li><a href="/guides/tents-guide/">Tents: how to place a tent next to every tree</a></li><li><a href="/guides/how-to-castle-in-chess/">How to castle in chess, and when you shouldn&#39;t</a></li><li><a href="/guides/picture-logic-guide/">Picture Logic: how to reveal the hidden picture</a></li><li><a href="/guides/ludo-house-rules/">Ludo rules around the world: house rules and variations</a></li><li><a href="/guides/light-up-guide/">Light Up: how to light every square</a></li><li><a href="/guides/pawn-structure-basics/">Pawn structure basics for beginners</a></li><li><a href="/guides/math-cages-guide/">Math Cages: how to solve every cage</a></li><li><a href="/guides/cross-sums-guide/">Cross Sums: the magic sums that solve every grid</a></li><li><a href="/guides/ludo-computer-players/">How Ludo computer players think (Easy, Medium, Hard)</a></li><li><a href="/guides/loop-line-guide/">Loop Line: patterns that draw the loop for you</a></li><li><a href="/guides/chess-move-checklist/">How to think about a move: a simple chess checklist</a></li><li><a href="/guides/pearl-loop-guide/">Pearl Loop: black and white pearl patterns</a></li><li><a href="/guides/islands-guide/">Islands: how to paint the sea around every island</a></li><li><a href="/guides/ludo-probability/">Ludo probability: how often you roll a 6</a></li><li><a href="/guides/shaded-rooms-guide/">Shaded Rooms: how to shade every room</a></li><li><a href="/guides/stalemate-in-chess/">Stalemate tricks and how to avoid them</a></li><li><a href="/guides/rectangles-guide/">Rectangles: how to cut the grid into the right shapes</a></li><li><a href="/guides/futoshiki-guide/">Futoshiki: how to read the signs and solve every grid</a></li><li><a href="/guides/common-chess-mistakes/">The 10 most common beginner chess mistakes</a></li><li><a href="/guides/skyscrapers-guide/">Skyscrapers: what the edge numbers tell you</a></li><li><a href="/guides/key-maze-guide/">Key Maze: how to collect every key in the fewest moves</a></li><li><a href="/guides/color-beams-guide/">Colour Beams: how to guide two lasers with shared mirrors</a></li><li><a href="/guides/ludo-online-tips/">Playing Ludo online: tips for quick play and tables</a></li><li><a href="/guides/number-pyramid-guide/">Number Pyramid: how to fill every block without guessing</a></li><li><a href="/guides/chess-piece-values-and-trades/">Chess piece values and when to trade</a></li><li><a href="/guides/river-crossing-guide/">River Crossing: how to get everything across safely</a></li><li><a href="/guides/ludo-2-players-vs-4-players/">Ludo with 2 players vs 4 players: how strategy changes</a></li><li><a href="/guides/color-sort-guide/">Color Sort: how to sort every tube without getting stuck</a></li><li><a href="/guides/laser-mirrors-guide/">Laser Mirrors: how to bounce the beam to the gem</a></li><li><a href="/guides/forks-pins-and-skewers/">Forks, pins and skewers: the three tactics that win games</a></li><li><a href="/guides/ice-slide-guide/">Ice Slide: how to stop the puck on the star</a></li><li><a href="/guides/lights-cube-guide/">Lights Cube: how to turn every light off</a></li><li><a href="/guides/ludo-safe-squares-explained/">Ludo safe squares explained (and why my game has no blocks)</a></li><li><a href="/guides/mine-finder-guide/">Mine Finder and Mine Finder Cube: solve without guessing</a></li><li><a href="/guides/basic-chess-endgames/">Basic chess endgames: king and queen, king and rook</a></li><li><a href="/guides/pipe-cube-guide/">Pipe Cube: how to connect every pipe</a></li><li><a href="/guides/box-push-guide/">Box Push: how to avoid dead ends</a></li><li><a href="/guides/common-ludo-mistakes/">The 8 most common Ludo mistakes</a></li><li><a href="/guides/block-escape-guide/">Block Escape: how to clear every shape</a></li><li><a href="/guides/checkmate-patterns-for-beginners/">Checkmate patterns every beginner should know</a></li><li><a href="/guides/number-place-sudoku-guide/">Number Place: sudoku rules and solving techniques</a></li><li><a href="/guides/how-to-play-ludo/">How to play Ludo: the complete rules</a></li><li><a href="/guides/chess-rules-for-beginners/">Chess rules for beginners</a></li><li><a href="/guides/logic-puzzle-tips/">How to get better at logic puzzles</a></li><li><a href="/guides/ludo-strategy-tips/">10 Ludo strategy tips that actually win games</a></li><li><a href="/guides/chess-openings-for-beginners/">Chess openings for beginners</a></li><li><a href="/guides/tower-of-hanoi-solution/">How to solve the Tower of Hanoi in the fewest moves</a></li><li><a href="/guides/chess-clocks-explained/">Chess clocks explained: 3+2, 5+0 and 10+0</a></li></ul></article></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div class="footer-brand"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="38" height="38">BSMIB</a><div class="footer-slogan">Built solo. Made in Bangladesh.</div><p>A one-person game studio. Every game is designed, coded and published by Shahriyar.</p></div>
+<div><h4>Games</h4><ul><li><a href="https://puzzle.bsmib.com/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/">Chess (BSMIB)</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://bsmib.itch.io/" rel="noopener">itch.io</a></li></ul></div>
+<div><h4>Privacy</h4><ul><li><a href="/privacy/">Website privacy</a></li><li><a href="https://puzzle.bsmib.com/privacy/">Puzzle (BSMIB)</a></li><li><a href="https://ludo.bsmib.com/privacy/">LUDO (BSMIB)</a></li><li><a href="https://chess.bsmib.com/privacy/">Chess (BSMIB)</a></li></ul></div>
+</div>
+<div class="footer-base"><span>&copy; 2026 BSMIB. Made by Shahriyar in Bangladesh.</span><span>Google Play and the Google Play logo are trademarks of Google LLC.</span></div>
+</div></footer>
+</body>
+</html>
